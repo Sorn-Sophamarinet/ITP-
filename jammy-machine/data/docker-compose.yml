@@ -1,0 +1,8 @@
+services: 
+  nignx-cont: 
+    image: nginx:latest 
+    ports: 
+      - 8080:80 
+    volumes: 
+      nginx-vol:/etc/nginx/nginx.conf:rw
+

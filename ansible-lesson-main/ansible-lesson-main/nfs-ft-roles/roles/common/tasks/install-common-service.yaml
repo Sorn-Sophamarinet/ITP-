@@ -1,0 +1,3 @@
+- name: install common services 
+  debug: 
+    msg: "Install common services !! "

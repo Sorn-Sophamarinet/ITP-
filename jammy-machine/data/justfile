@@ -1,0 +1,17 @@
+username:="Marinet"
+infra option :
+#!/bin/bash
+  echo "User option is "{{ option }}"
+case {{ option }} in "up")
+  echo "Bringing the infra up ";;
+"down")
+  echo"Bringing the infra down";;
+*)
+  echo"Invalid option !! Just up/down";;
+esac
+test:
+  echo"Testing from just file "
+  echo"Current date is : $(date)"
+greeting:
+  echo"Current user is : $(whoami)"
+  echo"Login at : $(date)"
