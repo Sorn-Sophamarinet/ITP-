@@ -1,5 +1,5 @@
 galaxy_info:
-  author: keoKAY 
+  author: Marinet
   description: Anisble role for SETUP NFS and client 
   min_ansible_version: "2.9"
   license: MIT

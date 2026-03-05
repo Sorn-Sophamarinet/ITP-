@@ -12,3 +12,8 @@ nfs-client:
     echo "Setting up NFS Client ... " 
     ansible-playbook -i inventory.ini \
         playbooks/nfs-client.yaml 
+
+nfs-all: 
+    echo "Setting up NFS Client ... " 
+    ansible-playbook -i inventory.ini \
+        playbooks/nfs-main.yaml 
